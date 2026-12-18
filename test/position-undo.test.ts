@@ -1,15 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { Shape } from '../src/domain/Shape.js';
-import { Rect } from '../src/domain/Rect.js';
-import { Circle } from '../src/domain/Circle.js';
-import { Ellipse } from '../src/domain/Ellipse.js';
-import { Line } from '../src/domain/Line.js';
-import { Text } from '../src/domain/Text.js';
-import { Group } from '../src/domain/Group.js';
-import { EditorSession } from './helpers/TestRuntime.js';
-import { MoveCommand } from '../src/application/MoveCommand.js';
-import { SvgCodec } from './helpers/TestRuntime.js';
+import { Circle, Ellipse, Group, Line, MoveCommand, Rect, Shape, Text } from '../src/api/index.js';
+import { EditorSession, SvgCodec } from './helpers/TestRuntime.js';
 import { MemoryDocumentStore } from './helpers/MemoryDocumentStore.js';
 
 test('position undo restores only coordinates for each leaf type', async t => {

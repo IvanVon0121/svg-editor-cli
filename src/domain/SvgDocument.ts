@@ -1,5 +1,5 @@
-import { Group } from "./Group.js";
-import { Shape } from "./Shape.js";
+import { Group } from "./shapes/Group.js";
+import { Shape } from "./shapes/Shape.js";
 import { Validator } from "./Validator.js";
 
 /** 聚合根负责文档级不变量：唯一 id、树结构、层叠顺序与画布。 */

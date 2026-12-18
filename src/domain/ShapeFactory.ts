@@ -1,4 +1,4 @@
-import { Shape } from './Shape.js';
+import { Shape } from './shapes/Shape.js';
 import type { ShapeProvider, SvgShapeData } from './ShapeProvider.js';
 
 /** Dispatches through the injected catalog; providers own format-specific reconstruction. */

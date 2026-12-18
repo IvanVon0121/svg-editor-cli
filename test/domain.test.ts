@@ -1,13 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { Circle } from "../src/domain/Circle.js";
-import { Ellipse } from "../src/domain/Ellipse.js";
-import { Group } from "../src/domain/Group.js";
-import { Line } from "../src/domain/Line.js";
-import { Rect } from "../src/domain/Rect.js";
+import { Circle, Ellipse, Group, Line, Rect, SvgDocument, Text } from '../src/api/index.js';
 import { ShapeFactory } from './helpers/TestRuntime.js';
-import { SvgDocument } from "../src/domain/SvgDocument.js";
-import { Text } from "../src/domain/Text.js";
 
 test("all concrete shapes own their geometry and preserve SVG default styles", () => {
   const rect = new Rect("r", 1, 2, 3, 4);

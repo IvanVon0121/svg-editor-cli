@@ -1,23 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { EditorSession } from './helpers/TestRuntime.js';
-import { CommandTrigger } from '../src/application/CommandTrigger.js';
-import { SaveCommand } from '../src/application/SaveCommand.js';
-import { CreateCommand } from '../src/application/CreateCommand.js';
-import { MoveCommand } from '../src/application/MoveCommand.js';
-import { ScaleCommand } from '../src/application/ScaleCommand.js';
-import { SetCommand } from '../src/application/SetCommand.js';
-import { GroupCommand } from '../src/application/GroupCommand.js';
-import { UngroupCommand } from '../src/application/UngroupCommand.js';
-import { DeleteCommand } from '../src/application/DeleteCommand.js';
-import { AddToCommand } from '../src/application/AddToCommand.js';
-import { FrontCommand } from '../src/application/FrontCommand.js';
-import { BackCommand } from '../src/application/BackCommand.js';
+import { EditorSession, SvgCodec } from './helpers/TestRuntime.js';
+import {
+  AddToCommand, BackCommand, CommandTrigger, CreateCommand, DeleteCommand, FrontCommand,
+  GroupCommand, MoveCommand, Rect, SaveCommand, ScaleCommand, SetCommand, SvgDocument,
+  UngroupCommand,
+} from '../src/api/index.js';
 import { CommandFactory } from '../src/cli/CommandFactory.js';
 import { CommandDispatcher } from '../src/cli/CommandDispatcher.js';
-import { SvgDocument } from '../src/domain/SvgDocument.js';
-import { Rect } from '../src/domain/Rect.js';
-import { SvgCodec } from './helpers/TestRuntime.js';
 import { MemoryDocumentStore } from './helpers/MemoryDocumentStore.js';
 
 async function fixture(): Promise<EditorSession> {

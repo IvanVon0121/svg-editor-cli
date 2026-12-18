@@ -1,1 +1,1 @@
-export * from '../application/Token.js';
+export * from '../application/input/Token.js';

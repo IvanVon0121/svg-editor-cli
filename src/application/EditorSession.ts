@@ -1,11 +1,11 @@
-import { EditReceiver } from './EditReceiver.js';
-import { CommandExecutor } from './CommandExecutor.js';
+import { EditReceiver } from './receivers/EditReceiver.js';
+import { CommandExecutor } from './execution/CommandExecutor.js';
 import { SvgDocument } from '../domain/SvgDocument.js';
 import type { DocumentStore } from './DocumentStore.js';
-import type { EditCommand } from './EditCommand.js';
+import type { EditCommand } from './execution/EditCommand.js';
 import { ShapeFactory } from '../domain/ShapeFactory.js';
-import type { ExtensionSet } from './Plugin.js';
-import { History } from './History.js';
+import type { ExtensionSet } from './extensions/Plugin.js';
+import { History } from './history/History.js';
 
 /** 当前文档的生命周期，以及编辑与文件操作之间的历史边界。 */
 export class EditorSession {

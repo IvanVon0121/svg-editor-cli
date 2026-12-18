@@ -1,5 +1,5 @@
 import type { CommandSource } from './CommandSource.js';
-import type { CommandExecutor } from '../application/CommandExecutor.js';
+import type { CommandExecutor } from '../application/execution/CommandExecutor.js';
 
 /** CLI 入口：取得抽象命令、委托执行器、格式化错误，不接触业务接收者。 */
 export class CommandDispatcher {

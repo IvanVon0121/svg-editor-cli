@@ -3,8 +3,8 @@ import { createRequire } from 'node:module';
 import { dirname, isAbsolute, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { moduleResolve } from 'import-meta-resolve';
-import type { Plugin, PluginManifest } from '../application/Plugin.js';
-import { ExtensionRegistry } from '../application/ExtensionRegistry.js';
+import type { Plugin, PluginManifest } from '../application/extensions/Plugin.js';
+import { ExtensionRegistry } from '../application/extensions/ExtensionRegistry.js';
 
 export interface CodePluginEntry {
   readonly plugin: Plugin;

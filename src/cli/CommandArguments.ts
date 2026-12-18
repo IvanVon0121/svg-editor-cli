@@ -1,1 +1,1 @@
-export * from '../application/CommandArguments.js';
+export * from '../application/input/CommandArguments.js';

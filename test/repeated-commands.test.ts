@@ -1,15 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { CommandTrigger } from '../src/application/CommandTrigger.js';
-import { CreateCommand } from '../src/application/CreateCommand.js';
-import { DeleteCommand } from '../src/application/DeleteCommand.js';
+import {
+  Circle, CommandTrigger, CreateCommand, DeleteCommand, Group, MoveCommand, Rect, SaveCommand,
+  SetCommand,
+} from '../src/api/index.js';
 import { EditorSession } from './helpers/TestRuntime.js';
-import { MoveCommand } from '../src/application/MoveCommand.js';
-import { SaveCommand } from '../src/application/SaveCommand.js';
-import { SetCommand } from '../src/application/SetCommand.js';
-import { Circle } from '../src/domain/Circle.js';
-import { Group } from '../src/domain/Group.js';
-import { Rect } from '../src/domain/Rect.js';
 import { MemoryDocumentStore } from './helpers/MemoryDocumentStore.js';
 
 async function fixture() {

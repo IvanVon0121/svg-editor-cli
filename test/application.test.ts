@@ -1,17 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { AddToCommand } from '../src/application/AddToCommand.js';
-import { BackCommand } from '../src/application/BackCommand.js';
-import { CreateCommand } from '../src/application/CreateCommand.js';
-import { DeleteCommand } from '../src/application/DeleteCommand.js';
+import {
+  AddToCommand, BackCommand, CreateCommand, DeleteCommand, FrontCommand, GroupCommand,
+  MoveCommand, ScaleCommand, SetCommand, SvgDocument, UngroupCommand,
+} from '../src/api/index.js';
 import { EditorSession } from './helpers/TestRuntime.js';
-import { FrontCommand } from '../src/application/FrontCommand.js';
-import { GroupCommand } from '../src/application/GroupCommand.js';
-import { MoveCommand } from '../src/application/MoveCommand.js';
-import { ScaleCommand } from '../src/application/ScaleCommand.js';
-import { SetCommand } from '../src/application/SetCommand.js';
-import { UngroupCommand } from '../src/application/UngroupCommand.js';
-import { SvgDocument } from '../src/domain/SvgDocument.js';
 import { MemoryDocumentStore } from './helpers/MemoryDocumentStore.js';
 
 function state(session: EditorSession): string {

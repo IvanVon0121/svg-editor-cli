@@ -1,7 +1,7 @@
 import builtinShapes, { manifest as shapesManifest } from '../../plugins/builtin-shapes/index.js';
 import builtinCommands, { manifest as commandsManifest } from '../../plugins/builtin-commands/index.js';
 import { EditorSession } from '../application/EditorSession.js';
-import { ExtensionRegistry } from '../application/ExtensionRegistry.js';
+import { ExtensionRegistry } from '../application/extensions/ExtensionRegistry.js';
 import { ShapeFactory } from '../domain/ShapeFactory.js';
 import { SvgCodec } from '../infrastructure/SvgCodec.js';
 import { SvgFileStore } from '../infrastructure/SvgFileStore.js';

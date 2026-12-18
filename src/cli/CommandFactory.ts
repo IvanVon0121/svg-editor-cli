@@ -1,5 +1,5 @@
 import type { EditorSession } from '../application/EditorSession.js';
-import type { Command } from '../application/Command.js';
+import type { Command } from '../application/execution/Command.js';
 import type { CommandSource } from './CommandSource.js';
 import { Tokenizer } from './Tokenizer.js';
 import { CommandArguments } from './CommandArguments.js';

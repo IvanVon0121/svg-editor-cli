@@ -7,7 +7,7 @@ import type { TestContext } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import type { CommandProvider, Plugin, PluginContext, PluginManifest } from '../src/api/index.js';
-import { ExtensionRegistry } from '../src/application/ExtensionRegistry.js';
+import { ExtensionRegistry } from '../src/api/integration.js';
 import { PluginLoader } from '../src/host/PluginLoader.js';
 import { Runtime } from '../src/host/Runtime.js';
 

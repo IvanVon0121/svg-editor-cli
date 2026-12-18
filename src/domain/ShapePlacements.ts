@@ -1,4 +1,4 @@
-import type { Shape } from './Shape.js';
+import type { Shape } from './shapes/Shape.js';
 
 /** 只保留移动节点的引用、旧父节点和旧下标，不复制兄弟节点或子树。 */
 export class ShapePlacements {
